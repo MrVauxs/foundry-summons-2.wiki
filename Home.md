@@ -1,1 +1,2 @@
-Welcome to the foundry-summons-2 wiki!
+- [Macro Examples](https://github.com/MrVauxs/foundry-summons-2/wiki/Advanced-Macros)
+- [API and Types](https://github.com/MrVauxs/foundry-summons-2/wiki/API)
