@@ -44,4 +44,5 @@ foundrySummons.SummonMenu.start({
 			func: (_actor, _input) => true,
 		},
 	],
-})```
+})
+```
