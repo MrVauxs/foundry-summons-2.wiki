@@ -1,11 +1,29 @@
 ## API
 
 ```ts
+interface SummonParams {
+	crosshairParameters?: Parameters<typeof Sequencer.Crosshair.show>[0];
+	crosshairCallbacks?: Parameters<typeof Sequencer.Crosshair.show>[1];
+	updateData?: object;
+}
+
+type PredicateParams = { uuid: string } | { actor: ActorPF2e };
+
 interface Window {
 	foundrySummons: {
-		SummonMenu: typeof SummonMenu;
-		pick: typeof pick;
-		settings: Settings;
+		SummonMenu: typeof SummonMenu; // ApplicationV2 & start(options: summonOptions)
+		pick: (params: SummonParams & PredicateParams) => Promise<TokenDocumentPF2e>;
+		settings: {
+			permission: number;
+			seeActors: boolean;
+		};
+		systemConstants: Record<
+			string, 
+			{
+				indexedFields?: string[];
+				filter?: (a: CompendiumIndexData) => boolean;
+			}
+		>;
 	};
 }
 ```
