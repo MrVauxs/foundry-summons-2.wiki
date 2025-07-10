@@ -13,6 +13,7 @@ interface Window {
 	foundrySummons: {
 		SummonMenu: typeof SummonMenu; // ApplicationV2 & start(options: summonOptions)
 		pick: (params: SummonParams & PredicateParams) => Promise<TokenDocumentPF2e>;
+                // The following values are live, meaning they instantly update with the settings without the need for a getter.
 		settings: {
 			permission: number;
 			seeActors: boolean;
