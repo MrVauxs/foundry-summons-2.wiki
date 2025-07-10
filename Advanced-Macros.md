@@ -2,6 +2,7 @@ Here is an example macro with every option filled in.
 
 ```js
 foundrySummons.SummonMenu.start({
+	updateData: { name: "Test Summon", prototypeToken: { name: "Test Summon" } }
 	packs: ["pf2e.pathfinder-npc-core"],
 	toggles: [
 		{
