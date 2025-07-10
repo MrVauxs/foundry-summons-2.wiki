@@ -18,6 +18,7 @@ interface Window {
 			{
 				indexedFields?: string[];
 				filter?: (a: CompendiumIndexData) => boolean;
+				sort?: (a: CompendiumIndexData, b: CompendiumIndexData, input: any) => number;
 			}
 		>;
                 // The following values are live, meaning they instantly update with the settings without the need for a getter.
