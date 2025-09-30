@@ -1,4 +1,4 @@
-Here is an example macro with every option filled in.
+# Summon Menu Examples
 
 ```js
 foundrySummons.SummonMenu.start({
@@ -47,3 +47,25 @@ foundrySummons.SummonMenu.start({
 	],
 })
 ```
+
+# Summon Token Examples
+
+```js
+foundrySummons.pick({ 
+    uuid: "Compendium Actor UUID", 
+    updateData: { 
+       ["system.details.level.value"]: 10 
+    }
+});
+```
+
+```js
+foundrySummons.pick({ 
+    uuid: "Actor UUID", 
+    tokenData: { name: "TEST", alpha: 0 },
+    drawPing: false,
+});
+```
+
+> [!note]
+> It is worth noting that existing actors (i.e. ones not in a compendium) wont be updated as per `updateData` due to it inherently being a risky operation for what should be temporary actors. The module warns you if you are attempting to pass updates to an actor that won't accept them.
