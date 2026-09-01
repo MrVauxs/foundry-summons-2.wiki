@@ -2,7 +2,7 @@
 
 ```js
 foundrySummons.SummonMenu.start({
-	updateData: { name: "Test Summon", prototypeToken: { name: "Test Summon" } }
+	updateData: { name: "Test Summon", prototypeToken: { name: "Test Summon" } },
 	packs: ["pf2e.pathfinder-npc-core"],
 	toggles: [
 		{
@@ -48,6 +48,8 @@ foundrySummons.SummonMenu.start({
 })
 ```
 
+<img width="882" height="699" alt="image" src="https://github.com/user-attachments/assets/8bd6a43c-163a-45ec-9353-eb5ef568df31" />
+
 # Summon Token Examples
 
 ```js
@@ -58,6 +60,7 @@ foundrySummons.pick({
     }
 });
 ```
+
 
 ```js
 foundrySummons.pick({ 
